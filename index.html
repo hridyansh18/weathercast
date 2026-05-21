@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>WeatherCast</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Loader -->
+
+  <div class="loader" id="loader">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Background -->
+
+  <div class="bg">
+
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+
+    <!-- Rain -->
+
+    <div class="rain" id="rain"></div>
+
+  </div>
+
+  <div class="container">
+
+    <!-- Navbar -->
+
+    <div class="navbar">
+
+      <div class="logo">☁ WeatherCast</div>
+
+      <button class="theme-btn" id="themeBtn">
+        🌙
+      </button>
+
+    </div>
+
+    <!-- Search -->
+
+    <div class="search-container">
+
+      <div class="search-box">
+
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Search city..."
+          autocomplete="off"
+        >
+
+        <button onclick="getWeather()">
+          Search
+        </button>
+
+        <button onclick="getLocationWeather()">
+          📍
+        </button>
+
+      </div>
+
+      <div class="suggestions" id="suggestions"></div>
+
+    </div>
+
+    <!-- Weather -->
+
+    <div class="weather-main">
+
+      <!-- Main -->
+
+      <div class="card main-weather">
+
+        <img
+          id="weatherIcon"
+          class="weather-icon"
+          src="https://openweathermap.org/img/wn/01d@4x.png"
+        >
+
+        <div class="temp" id="temp">28°C</div>
+
+        <div class="city" id="city">Mumbai</div>
+
+        <div class="description" id="description">
+          Sunny vibes ✨
+        </div>
+
+        <div class="date" id="date"></div>
+
+        <div class="ai-message" id="aiMessage">
+          Perfect weather for chilling 😎
+        </div>
+
+      </div>
+
+      <!-- Details -->
+
+      <div class="card">
+
+        <div class="details">
+
+          <div class="detail-card">
+            <h3>💧 Humidity</h3>
+            <p id="humidity">65%</p>
+          </div>
+
+          <div class="detail-card">
+            <h3>🌬 Wind</h3>
+            <p id="wind">12 km/h</p>
+          </div>
+
+          <div class="detail-card">
+            <h3>🌡 Feels Like</h3>
+            <p id="feels">30°C</p>
+          </div>
+
+          <div class="detail-card">
+            <h3>👁 Visibility</h3>
+            <p id="visibility">6 km</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Forecast -->
+
+    <div class="forecast card">
+
+      <h2>5 Day Forecast</h2>
+
+      <div class="forecast-container" id="forecastContainer"></div>
+
+    </div>
+
+    <div class="footer">
+      Made with 💜 by Hridyansh
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
